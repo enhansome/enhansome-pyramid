@@ -964,8 +964,8 @@
             "id": 14284859,
             "language": "Python",
             "license": "MIT",
-            "last_commit": "2026-11-27T15:45:44Z",
-            "open_issues": 164,
+            "last_commit": "2026-11-28T22:48:19Z",
+            "open_issues": 163,
             "owner": "marshmallow-code",
             "repo": "marshmallow",
             "stars": 7242,
@@ -1151,11 +1151,11 @@
             "id": 16899445,
             "language": "Python",
             "license": "MIT",
-            "last_commit": "2026-11-25T18:08:25Z",
-            "open_issues": 13,
+            "last_commit": "2026-11-29T00:08:05Z",
+            "open_issues": 12,
             "owner": "marshmallow-code",
             "repo": "webargs",
-            "stars": 1410,
+            "stars": 1409,
             "topics": [
               "aiohttp",
               "bottlepy",
@@ -1209,7 +1209,7 @@
             "open_issues": 13,
             "owner": "ramses-tech",
             "repo": "ramses",
-            "stars": 302,
+            "stars": 301,
             "topics": [
               "pyramid",
               "python"
@@ -2307,10 +2307,10 @@
                 "language": "Python",
                 "license": "Apache-2.0",
                 "last_commit": "2026-11-27T09:47:49Z",
-                "open_issues": 571,
+                "open_issues": 572,
                 "owner": "pypi",
                 "repo": "warehouse",
-                "stars": 4203,
+                "stars": 4204,
                 "topics": [
                   "package-registry",
                   "package-repository",
@@ -2436,7 +2436,7 @@
     }
   ],
   "metadata": {
-    "last_updated": "2026-11-28T03:41:09.165Z",
+    "last_updated": "2026-11-29T02:46:09.631Z",
     "original_repository_info": {
       "archived": false,
       "description": "A curated list of awesome Pyramid apps, projects and resources.",
