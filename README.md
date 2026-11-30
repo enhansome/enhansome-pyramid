@@ -1,11 +1,11 @@
 # Awesome Pyramid with stars
 
-[![Awesome](https://cdn.rawgit.com/sindresorhus/awesome/d7305f38d29fed78fa85652e3a63e154dd8e8829/media/badge.svg)](https://github.com/sindresorhus/awesome) ⭐ 544,482 | 🐛 103 | 📅 2026-09-02
+[![Awesome](https://cdn.rawgit.com/sindresorhus/awesome/d7305f38d29fed78fa85652e3a63e154dd8e8829/media/badge.svg)](https://github.com/sindresorhus/awesome) ⭐ 545,015 | 🐛 103 | 📅 2026-09-02
 [![IRC
 Freenode](https://img.shields.io/badge/irc-freenode-blue.svg)](https://webchat.freenode.net/?channels=pyramid)
 
 A curated list of awesome Pyramid apps, projects and resources. Inspired by and
-based on [awesome-python](https://github.com/vinta/awesome-python/) ⭐ 337,781 | 🐛 18 | 🌐 Python | 📅 2026-11-28.
+based on [awesome-python](https://github.com/vinta/awesome-python/) ⭐ 338,011 | 🐛 19 | 🌐 Python | 📅 2026-11-28.
 
 * [Awesome Pyramid](#awesome-pyramid)
   * [Admin Interface](#admin-interface)
@@ -216,7 +216,7 @@ based on [awesome-python](https://github.com/vinta/awesome-python/) ⭐ 337,781 
 
 *Packages for developing RESTful APIs.*
 
-* [webargs](https://github.com/sloria/webargs) ⭐ 1,409 | 🐛 12 | 🌐 Python | 📅 2026-11-29 - A friendly library for parsing
+* [webargs](https://github.com/sloria/webargs) ⭐ 1,410 | 🐛 12 | 🌐 Python | 📅 2026-11-29 - A friendly library for parsing
   HTTP request arguments, with built-in support for popular web frameworks.
 * [cornice](https://github.com/Cornices/cornice) ⭐ 387 | 🐛 57 | 🌐 Python | 📅 2026-10-12 - provides helpers to
   build & document REST-ish Web Services with Pyramid, with decent default
@@ -308,8 +308,8 @@ provide new storage backends.*
 
 * [pyramid\_jinja2](https://github.com/Pylons/pyramid_jinja2) ⭐ 71 | 🐛 6 | 🌐 Python | 📅 2026-11-27 - Jinja2
   templating system bindings for the Pyramid web framework.
-* [Kajiki](https://github.com/nandoflorestan/kajiki) ⭐ 51 | 🐛 10 | 🌐 Python | 📅 2025-05-05 - provides fast well-formed XML templates, with [Pyramid integration](https://github.com/nandoflorestan/kajiki/blob/master/kajiki/integration/pyramid.py) ⭐ 51 | 🐛 10 | 🌐 Python | 📅 2025-05-05
-* [pyramid\_mako](https://github.com/Pylons/pyramid_mako) ⭐ 22 | 🐛 5 | 🌐 Python | 📅 2026-11-27 - Mako templating
+* [Kajiki](https://github.com/nandoflorestan/kajiki) ⭐ 51 | 🐛 10 | 🌐 Python | 📅 2026-11-29 - provides fast well-formed XML templates, with [Pyramid integration](https://github.com/nandoflorestan/kajiki/blob/master/kajiki/integration/pyramid.py) ⭐ 51 | 🐛 10 | 🌐 Python | 📅 2026-11-29
+* [pyramid\_mako](https://github.com/Pylons/pyramid_mako) ⭐ 22 | 🐛 5 | 🌐 Python | 📅 2026-11-30 - Mako templating
   system bindings for the Pyramid web framework.
 * [pyramid\_chameleon](https://github.com/Pylons/pyramid_chameleon) ⭐ 8 | 🐛 9 | 🌐 Python | 📅 2026-08-02 - Chameleon
   template compiler for pyramid.
@@ -417,7 +417,7 @@ provide new storage backends.*
 
 ## Other
 
-* [warehouse](https://github.com/pypa/warehouse) ⭐ 4,204 | 🐛 572 | 🌐 Python | 📅 2026-11-27 - Warehouse is a next
+* [warehouse](https://github.com/pypa/warehouse) ⭐ 4,206 | 🐛 572 | 🌐 Python | 📅 2026-11-27 - Warehouse is a next
   generation Python Package Repository designed to replace the legacy code base
   that currently powers PyPI.
 * [shootout](https://github.com/Pylons/shootout) ⭐ 105 | 🐛 1 | 🌐 Python | 📅 2013-10-03 - An example “idea
@@ -513,4 +513,4 @@ or neighboring rights to this work.
 
 ***
 
-> _Enhansomed by [enhansome](https://github.com/enhansome) on 2026-11-29._
+> _Enhansomed by [enhansome](https://github.com/enhansome) on 2026-11-30._
